@@ -18,9 +18,7 @@ Descargar Git desde https://git-scm.com/downloads
 
 Paso 1: Clonar el repositorio
 
-Abre Visual Studio y ejecuta:
-
-git clone https://github.com/papivic8/ExamenUnidad2_Patrones_LopezHernandezVictorManuel
+Abre Visual Studio y ejecuta: git clone https://github.com/papivic8/ExamenUnidad2_Patrones_LopezHernandezVictorManuel
 
 Paso 2: Entrar a la carpeta del proyecto
 ExamenUnidad2_Patrones_LopezHernandezVictorManuel
